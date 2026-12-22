@@ -28,9 +28,7 @@ For substantial methodological adaptations, implementation support, or collabora
 
 Melissa Y. Wei, MD, MPH, MS
 
-UCLA Division of General Internal Medicine & Health Services Research
-
-VA Greater Los Angeles Healthcare System
+UCLA Division of General Internal Medicine & Health Services Research // VA Greater Los Angeles Healthcare System
 
 mywei[at]mednet.ucla.edu
 
