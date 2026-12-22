@@ -27,7 +27,10 @@ This repository, code, algorithms, documentation, and associated materials are p
 For substantial methodological adaptations, implementation support, or collaborative opportunities, please contact: 
 
 Melissa Y. Wei, MD, MPH, MS
+
 UCLA Division of General Internal Medicine & Health Services Research
+
 VA Greater Los Angeles Healthcare System
+
 mywei[at]mednet.ucla.edu
 
