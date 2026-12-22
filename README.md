@@ -13,7 +13,7 @@ Users will need to alter code to match their desired cohort inclusion criteria a
 
 Code was developed in the University of California Health Data Warehouse (UCHDW) Databricks environment using a dialect called Databricks SQL (based on the ANSI SQL standard). This dialect builds upon and extends Spark SQL. Implementation in other OMOP datasets may require SQL dialect translation, and the SqlRender package in R (https://github.com/OHDSI/SqlRender), provided by OHDSI, can be used to convert between SQL dialects.
 
-# Use permissions
+# Terms of Use
 
 The Multimorbidity-Weighted Index (MWI) was developed by Melissa Y. Wei, MD, MPH, MS. 
 Software implementation and dissemination infrastructure were developed by the MWI team, including Ashley Kang, Arseniy Vasilyev, Anne Wang, Lucia Chen, and Alexandra Klomhaus. 
@@ -21,7 +21,6 @@ Please cite associated MWI publications and acknowledge use of the official MWI 
 
 Wei MY, Kang AJ, Klomhaus AM, et al. Computable phenotypes for multimorbidity measurement: development and implementation of a new electronic health record-based multimorbidity-weighted index for harmonized Observational Medical Outcomes Partnership data. J Am Med Inform Assoc. 2026;33(12):2215-2223. doi:10.1093/jamia/ocag161
 
-# Terms of Use
 This repository, code, algorithms, documentation, and associated materials are provided for research and academic use only. Unauthorized redistribution, modification, sublicensing, or commercial use without prior written permission is prohibited. Please retain all copyright and citation notices in derivative works or shared copies.
 
 # Contact 
