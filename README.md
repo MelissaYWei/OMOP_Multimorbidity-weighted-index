@@ -21,7 +21,7 @@ Please cite associated MWI publications and acknowledge use of the official MWI 
 
 Wei MY, Kang AJ, Klomhaus AM, et al. Computable phenotypes for multimorbidity measurement: development and implementation of a new electronic health record-based multimorbidity-weighted index for harmonized Observational Medical Outcomes Partnership data. J Am Med Inform Assoc. 2026;33(12):2215-2223. doi:10.1093/jamia/ocag161
 
-This repository, code, algorithms, documentation, and associated materials are provided for research and academic use only. Unauthorized redistribution, modification, sublicensing, or commercial use without prior written permission is prohibited. Please retain all copyright and citation notices in derivative works or shared copies.
+**This repository, code, algorithms, documentation, and associated materials are provided for research and academic use only. Unauthorized redistribution, modification, sublicensing, or commercial use without prior written permission is prohibited. Please retain all copyright and citation notices in derivative works or shared copies.**
 
 # Contact 
 For substantial methodological adaptations, implementation support, or collaborative opportunities, please contact: 
